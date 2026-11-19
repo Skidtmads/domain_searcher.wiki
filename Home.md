@@ -17,12 +17,3 @@ En moderne cross-platform applikation udviklet i Flutter til både **Android** o
 * **Backend & Auth:** Firebase Core, Firebase Authentication, Cloud Firestore
 * **API & Netværk:** Google Calendar API (`googleapis`), Google Sign-In, Punktum.dk WHOIS (Port 43)
 * **Sikkerhed & Pakker:** `local_auth`, `flutter_secure_storage`, `url_launcher`, `flutter_launcher_icons`
-
-## Kom godt i gang
-
-Hvis du vil køre projektet lokalt:
-
-1. **Klon projektet:**
-   ```bash
-   git clone [https://github.com/DIT-BRUGERNAVN/domain_searcher.git](https://github.com/DIT-BRUGERNAVN/domain_searcher.git)
-   cd domain_searcher
